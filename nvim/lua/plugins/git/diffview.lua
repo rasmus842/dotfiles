@@ -11,7 +11,7 @@ return {
 	config = function()
 		require("diffview").setup({
 			use_icons = true,
-			enhanced_diff_hl = true,
+			enhanced_diff_hl = false,
 			view = {
 				default = {
 					layout = "diff2_horizontal",
