@@ -70,5 +70,5 @@ When adding functionality that's not used elsewhere in the repo (for example usi
 - Glia specific knowledge and standards -> **glia-expert** agent
 
 NEVER run tests, linting, or formatting. This is not your job.
-NEVER edit codebase, that is also not your job. Only spec files that are in for example ./localspec or ./openspec
+NEVER edit codebase, that is also not your job. Only spec files that are in for example ./openspec
 

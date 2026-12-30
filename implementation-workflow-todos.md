@@ -1,6 +1,6 @@
 # Implementation workflow todos
 
-Findings from the chess scaffold run (2026-10-03, `localspec-apply`, 5 chunks, 6 implementers).
+Findings from the chess scaffold run (2026-10-03, 5 chunks, 6 implementers).
 Implementers stay minimal: they get the task/chunk only. Escalation lives in the orchestrator.
 
 ## Escalation never happened
