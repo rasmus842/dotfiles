@@ -45,6 +45,8 @@ return {
 			"diff",
 			"gitignore",
 			"dockerfile",
+			"terraform",
+			"hcl",
 		}
 
 		-- Install any parsers from the list that aren't present yet.

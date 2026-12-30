@@ -3,6 +3,7 @@ vim.filetype.add({
 		jenkinsfile = "groovy",
 		slim = "slim",
 		avsc = "json",
+		tf = "terraform",
 	},
 	pattern = { [".*/Jenkinsfile%.[%w_.-]+"] = "groovy" },
 })
