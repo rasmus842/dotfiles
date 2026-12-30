@@ -40,7 +40,7 @@ export PATH="$XDG_CONFIG_HOME/tmuxifier"`
    `~/.zprofile`:
 
    ```zsh
-   source "$HOME/dotfiles/zsh/.zprofile"
+   source "$HOME/dotfiles/zsh/zprofile.zsh"
    # machine-specific PATH below, e.g.
    # [[ -d "$HOME/work/bin" ]] && path=("$HOME/work/bin" $path)
    ```
@@ -48,7 +48,7 @@ export PATH="$XDG_CONFIG_HOME/tmuxifier"`
    `~/.zshrc`:
 
    ```zsh
-   source "$HOME/dotfiles/zsh/.zshrc"
+   source "$HOME/dotfiles/zsh/zshrc.zsh"
    # machine-specific env below
    ```
 
@@ -63,7 +63,7 @@ export PATH="$XDG_CONFIG_HOME/tmuxifier"`
 
 5. Load changes, either restart or `exec zsh -l`
 6. Make checks:
-   - starship: currently commented out in `zsh/.zshrc`; re-enable once `which starship` resolves
+   - starship: currently commented out in `zsh/zshrc.zsh`; re-enable once `which starship` resolves
    - `echo $options[login]` -> prints 'on' if login shell (login shell sources ~/.zprofile and then ~/.zshrc)
    - `echo $ZSH_VERSION`
    - `echo $0` -> `zsh`
