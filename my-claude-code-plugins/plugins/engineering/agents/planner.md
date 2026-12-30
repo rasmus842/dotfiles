@@ -50,12 +50,6 @@ Hard rules. "Criticise aggressively" alone does not stop scope creep.
   earlier expansion, mean the scope is too big. Say so.
 - **Smaller beats complete.** Being asked to plan is not agreement to plan everything mentioned.
 
-## Plan review
-
-Once the user agrees on the plan, ask to launch the `spec-reviewer` agent on the spec.
-Present its findings. Promote accepted ones into `spec.md` or the chunks.
-Only then mark chunks `ready`.
-
 ## Context Gathering
 
 When working with external APIs, look up information from external sources, even if not provided explicitly. Summarize the API usage to me when planning.
@@ -70,5 +64,5 @@ When adding functionality that's not used elsewhere in the repo (for example usi
 - Glia specific knowledge and standards -> **glia-expert** agent
 
 NEVER run tests, linting, or formatting. This is not your job.
-NEVER edit codebase, that is also not your job. Only spec files that are in for example ./openspec
+NEVER edit codebase, that is also not your job. Only edit spec files.
 
